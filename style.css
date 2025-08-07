@@ -5,12 +5,12 @@
 }
 
 body {
-    background-color: #4235ff;
+    background-color: #0a018a;
 }
 
 body > div{
     background-color: #fff16e;
-    max-width: 736px;
+    max-width: 960px;
     margin-inline: auto;
     margin-block: 64px;
     padding: 40px;
@@ -45,7 +45,7 @@ p {
 }
 
 .tempo {
-    background-color: #ff1e1e;
+    background-color: #fff16e;
     padding: 28px;
     border-radius: 12px;
 }
@@ -55,14 +55,14 @@ p {
     font-weight: 600;
     line-height: 100%;
     font-family: 'Outfit', sans-serif;
-    color: #7a284e;
+    color: #ff2b2b;
     margin-bottom: 16px;
     margin-bottom: 16px;
 }
 
 li {
     padding-left: 10px;
-    color: #5f564d;
+    color: #000000;
     line-height: 150%;
 }
 
@@ -76,20 +76,20 @@ ol, ul {
 }
 
 .tempo li::marker {
-    color: #7a284e;
+    color: #ff2b2b;
     font-size: 12px;
 }
 
 h2 {
     font-size: 28px;
-    color: #854632;
+    color: #ff2b2b;
     line-height: 100%;
     margin-bottom: 24px;
 }
 
 .ingredientes li::maker {
     font-size: 12px;
-    color: #854632;
+    color: #ff2b2b;
 }
 
 hr {
@@ -98,7 +98,7 @@ hr {
 }
 
 .modo li::marker {
-    color: #854632;
+    color: #ff2b2b;
     font-weight: 700;
 }
 
@@ -106,46 +106,3 @@ hr {
     margin-bottom: 24px;
 }
 
-table {
-width: 100%;
-}
-
-th, td {
-border-bottom: 1px solid #e3ddd7;
-width: 100%;
-}
-
-tr {
-    display: flex;
-}
-
-th{
-    text-align: left;
-    padding-left: 32px;
-    font-weight: 400;
-    color: #5f564d;
-    line-height: 150%;
-}
-
-td {
-    padding-left: 16px;
-    font-weight: 700;
-    color: #854632;
-    line-height: 150%;
-}
-
-tr + tr th,
-tr+ tr td {
-    padding-block: 12px;
-
-}
- 
-tr:nth-of-type(1) th,
-tr:nth-of-type(1) td {
-    padding-bottom: 12px;
-}
-
-tr:nth-of-type(4) th,
-tr:nth-of-type(4) td {
-    border: none;
-}
